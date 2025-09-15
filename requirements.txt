@@ -1,0 +1,9 @@
+requests
+pandas
+firebase-admin
+html5lib
+lxml
+
+# --- Development (opsional) ---
+python-dotenv
+
